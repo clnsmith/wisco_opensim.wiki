@@ -60,3 +60,18 @@
 * Close Visual Studio
 
 ## 4. Build WISCO_OpenSim
+* In CMAKE:
+[[images/cmake_wisco_opensim.jpg]]
+* Set Source: C:\wisco_opensim\source\
+* Set Build: C:\wisco_opensim\build\
+* Press 'Configure'
+* Use the following settings:
+ - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install
+* Press 'Generate'
+* Press 'Open Project' to open Visual Studio Solution
+
+* Right click on 'ALL_BUILD' and press 'Build'
+* Right click on 'INSTALL' and press 'Build'
+* Use drop down menu to change 'Debug' to 'RelWithDebugInfo'
+* Right click on 'ALL_BUILD' and press 'Build'
+* Right click on 'INSTALL' and press 'Build'
