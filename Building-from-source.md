@@ -26,7 +26,7 @@
 * Set Build: C:\wisco_opensim\build-dependencies\coldet
 * Press 'Configure'
 * Use the following settings:
- - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\coldet
+    CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\coldet
 * Press 'Generate'
 * Press 'Open Project' to open the Visual Studio Solution
 [[images/VS_coldet_build.JPG]]
