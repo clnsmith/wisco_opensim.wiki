@@ -21,7 +21,7 @@
 
 ### 3.2 Install coldet
 * Open CMAKE
-[[images/cmake_coldet.jpg]]
+[[images/cmake_coldet.JPG]]
 * Set Source: C:\wisco_opensim\source\dependencies\coldet
 * Set Build: C:\wisco_opensim\build-dependencies\coldet
 * Press 'Configure'
