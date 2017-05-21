@@ -29,9 +29,9 @@
  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\coldet
 * Press 'Generate'
 * Press 'Open Project' to open the Visual Studio Solution
-[[images/VS_coldet_build.jpg]]
+[[images/VS_coldet_build.JPG]]
 * Right click on 'ALL_BUILD' and press 'Build'
-[[images/VS_coldet_install.jpg]]
+[[images/VS_coldet_install.JPG]]
 * Right click on 'INSTALL' and press 'Build'
 [[VS_coldet_rel_debug.JPG]]
 * Use drop down menu to change 'Debug' to 'RelWithDebugInfo'
@@ -41,7 +41,7 @@
 
 ### 3.3 Install HDF5
 * In CMAKE:
-[[images/cmake_HDF5.jpg]]
+[[images/cmake_HDF5.JPG]]
 * Set Source: C:\wisco_opensim\source\dependencies\HDF5
 * Set Build: C:\wisco_opensim\build-dependencies\HDF5
 * Press 'Configure'
@@ -61,7 +61,7 @@
 
 ## 4. Build WISCO_OpenSim
 * In CMAKE:
-[[images/cmake_wisco_opensim.jpg]]
+[[images/cmake_wisco_opensim.JPG]]
 * Set Source: C:\wisco_opensim\source\
 * Set Build: C:\wisco_opensim\build\
 * Press 'Configure'
