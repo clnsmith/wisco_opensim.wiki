@@ -46,10 +46,10 @@
 * Set Build: C:\wisco_opensim\build-dependencies\HDF5
 * Press 'Configure'
 * Use the following settings:
- - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\HDF5
- - BUILD_SHARED_LIBS: OFF
- - BUILD_CPP_LIB: ON
- - BUILD_HL_LIB: ON
+  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\HDF5
+  - BUILD_SHARED_LIBS: OFF
+  - BUILD_CPP_LIB: ON
+  - BUILD_HL_LIB: ON
 * Press 'Generate'
 * Press 'Open Project' to open Visual Studio Solution
 * Right click on 'ALL_BUILD' and press 'Build'
@@ -66,7 +66,7 @@
 * Set Build: C:\wisco_opensim\build\
 * Press 'Configure'
 * Use the following settings:
- - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install
+  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install
 * Press 'Generate'
 * Press 'Open Project' to open Visual Studio Solution
 
