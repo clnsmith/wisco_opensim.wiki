@@ -11,13 +11,15 @@
 * Put the repo in the following location C:\github\wisco_opensim\source
 
 ## 3. Build external libraries
+At the moment wisco_opensim uses `coldet` for collision detection (https://sourceforge.net/projects/coldet/) and `HDF5` for generating binary .h5 data files (https://support.hdfgroup.org/HDF5/).  
+
 ### 3.1 Create the following folders:
-* C:\wisco_opensim\build
-* C:\wisco_opensim\install
-* C:\wisco_opensim\build-dependencies\coldet
-* C:\wisco_opensim\build-dependencies\HDF5
-* C:\wisco_opensim\install-dependencies\coldet
-* C:\wisco_opensim\install-dependencies\HDF5
+* C:\github\wisco_opensim\build
+* C:\github\wisco_opensim\install
+* C:\github\wisco_opensim\build-dependencies\coldet
+* C:\github\wisco_opensim\build-dependencies\HDF5
+* C:\github\wisco_opensim\install-dependencies\coldet
+* C:\github\wisco_opensim\install-dependencies\HDF5
 
 ### 3.2 Install coldet
 * Open CMAKE
