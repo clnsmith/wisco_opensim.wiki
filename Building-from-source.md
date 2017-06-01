@@ -26,11 +26,11 @@ wisco_opensim uses the following external libraries:
 ### 3.2 Install coldet
 * Open CMAKE
 [[images/cmake_coldet.JPG]]
-* Set Source: C:\wisco_opensim\source\dependencies\coldet
-* Set Build: C:\wisco_opensim\build-dependencies\coldet
+* Set Source: C:\github\wisco_opensim\source\dependencies\coldet
+* Set Build: C:\github\wisco_opensim\build-dependencies\coldet
 * Press 'Configure'
 * Use the following settings:
-  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\coldet
+  - CMAKE_INSTALL_PREFIX: C:\github\wisco_opensim\install-dependencies\coldet
 * Press 'Generate'
 * Press 'Open Project' to open the Visual Studio Solution
 [[images/VS_coldet_build.JPG]]
@@ -46,11 +46,11 @@ wisco_opensim uses the following external libraries:
 ### 3.3 Install HDF5
 * In CMAKE:
 [[images/cmake_HDF5.JPG]]
-* Set Source: C:\wisco_opensim\source\dependencies\HDF5
-* Set Build: C:\wisco_opensim\build-dependencies\HDF5
+* Set Source: C:\github\wisco_opensim\source\dependencies\HDF5
+* Set Build: C:\github\wisco_opensim\build-dependencies\HDF5
 * Press 'Configure'
 * Use the following settings:
-  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install-dependencies\HDF5
+  - CMAKE_INSTALL_PREFIX: C:\github\wisco_opensim\install-dependencies\HDF5
   - BUILD_SHARED_LIBS: OFF
   - BUILD_CPP_LIB: ON
   - BUILD_HL_LIB: ON
@@ -66,11 +66,11 @@ wisco_opensim uses the following external libraries:
 ## 4. Build WISCO_OpenSim
 * In CMAKE:
 [[images/cmake_wisco_opensim.JPG]]
-* Set Source: C:\wisco_opensim\source\
-* Set Build: C:\wisco_opensim\build\
+* Set Source: C:\github\wisco_opensim\source\
+* Set Build: C:\github\wisco_opensim\build\
 * Press 'Configure'
 * Use the following settings:
-  - CMAKE_INSTALL_PREFIX: C:\wisco_opensim\install
+  - CMAKE_INSTALL_PREFIX: C:\github\wisco_opensim\install
 * Press 'Generate'
 * Press 'Open Project' to open Visual Studio Solution
 
