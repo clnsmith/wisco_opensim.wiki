@@ -1,14 +1,13 @@
-# WISCO_ContactAnalysis
 The WISCO_ContactAnalysis reads in the states from a simulation (.mot), analyzes the WISCO_ElasticFoundationForce components throughout the simulation and writes output files to visualize and store the resulting articular contact maps. 
 
-## Output Files
-### .h5 (hdf5)
+# Output Files
+## .h5 (hdf5)
 A Binary file that stores:
--Triangle Values (pressure, proximity)
--Vertex Values (pressure, proximity) [NOTE: These are interpolated from triangle values]
--Summary metrics (Total, Medial, Lateral)
-++Mean Pressure
-++Max Pressure
+* Triangle Values (pressure, proximity)
+* Vertex Values (pressure, proximity) [NOTE: These are interpolated from triangle values]
+* Summary metrics (Total, Medial, Lateral)
+  * Mean Pressure
+  * Max Pressure
 ++Mean Proximity
 ++Max Proximity
 ++Contact Area
