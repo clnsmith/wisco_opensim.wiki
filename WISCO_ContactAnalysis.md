@@ -8,11 +8,22 @@ A Binary file that stores:
 * Summary metrics (Total, Medial, Lateral)
   * Mean Pressure
   * Max Pressure
-++Mean Proximity
-++Max Proximity
-++Contact Area
-++Center of Pressure [x,y,z]
-++Contact Force [x,y,z]
+  * Mean Proximity
+  * Max Proximity
+  * Contact Area
+  * Center of Pressure [x,y,z]
+  * Contact Force [x,y,z]
+
+Read using:
+**HDFView** (free):
+https://support.hdfgroup.org/products/java/hdfview/
+
+**MATLAB**:
+https://www.mathworks.com/help/matlab/high-level-functions.html
+
+**Python, C++**
+
+## .vtp files (
 
 
 
